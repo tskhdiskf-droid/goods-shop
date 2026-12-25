@@ -1,0 +1,9 @@
+project_id = "goods-shop"
+
+[auth.email]
+# 이메일 인증 없이 바로 가입
+enable_confirmations = false
+
+[functions.confirm-payment]
+# 로그인 확인은 함수 안에서 직접 한다 (index.ts 1번 단계)
+verify_jwt = false

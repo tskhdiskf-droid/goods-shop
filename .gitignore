@@ -1,0 +1,10 @@
+# 비밀 값이 들어갈 수 있는 파일은 절대 올리지 않는다
+.env
+.env.*
+*.key
+supabase/.temp/
+supabase/.branches/
+.claude/settings.local.json
+
+desktop.ini
+Thumbs.db

@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>상품 | 굿즈샵</title>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🎁</text></svg>">
+  <link rel="stylesheet" href="css/style.css">
+  <script defer src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.121.0/dist/umd/supabase.js" integrity="sha384-8iyj9fdzaHyaEbnrpV+/XO7DfQDpyCLUCXjvf8ZUSCdo2V6Tl2aFEkgp+PKsaN+p" crossorigin="anonymous"></script>
+  <script defer src="https://js.tosspayments.com/v2/standard"></script>
+  <script defer src="js/config.js"></script>
+  <script defer src="js/common.js"></script>
+  <script defer src="js/shop.js"></script>
+</head>
+<body>
+  <header id="header"></header>
+  <main>
+    <p id="message" class="message" role="status" hidden></p>
+
+    <section id="shop">
+      <h1>오늘의 굿즈</h1>
+      <ul id="product-list" class="grid"></ul>
+    </section>
+
+    <section id="checkout" class="panel" hidden>
+      <button id="back-button" type="button" class="link-button">← 상품 목록으로</button>
+      <h1>주문하기</h1>
+      <div class="line"><span id="checkout-name"></span><span id="checkout-price"></span></div>
+      <div class="line">
+        <label for="quantity">수량</label>
+        <input id="quantity" type="number" min="1" max="99" value="1" inputmode="numeric">
+      </div>
+      <div class="line total"><span>결제 금액</span><strong id="checkout-total"></strong></div>
+      <div id="payment-method"></div>
+      <div id="agreement"></div>
+      <button id="pay-button" type="button" class="button wide" disabled>결제하기</button>
+    </section>
+  </main>
+  <footer>연습용 사이트입니다. 테스트 결제라 실제 돈은 빠져나가지 않습니다.</footer>
+</body>
+</html>

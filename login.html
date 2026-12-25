@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>로그인 | 굿즈샵</title>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🎁</text></svg>">
+  <link rel="stylesheet" href="css/style.css">
+  <script defer src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.121.0/dist/umd/supabase.js" integrity="sha384-8iyj9fdzaHyaEbnrpV+/XO7DfQDpyCLUCXjvf8ZUSCdo2V6Tl2aFEkgp+PKsaN+p" crossorigin="anonymous"></script>
+  <script defer src="js/config.js"></script>
+  <script defer src="js/common.js"></script>
+  <script defer src="js/login.js"></script>
+</head>
+<body>
+  <header id="header"></header>
+  <main>
+    <section class="panel narrow">
+      <h1 id="title">로그인</h1>
+    <p id="message" class="message" role="status" hidden></p>
+      <form id="auth-form">
+        <label for="email">이메일</label>
+        <input id="email" type="email" autocomplete="email" required>
+        <label for="password">비밀번호</label>
+        <input id="password" type="password" autocomplete="current-password" minlength="6" required>
+        <p id="password-hint" class="muted" hidden>6자 이상으로 정해주세요.</p>
+        <button id="submit-button" type="submit" class="button wide">로그인</button>
+      </form>
+      <p class="muted center"><span id="toggle-text">아직 회원이 아니신가요?</span>
+        <button id="toggle-button" type="button" class="link-button">회원가입</button></p>
+    </section>
+  </main>
+  <footer>연습용 사이트입니다. 테스트 결제라 실제 돈은 빠져나가지 않습니다.</footer>
+</body>
+</html>

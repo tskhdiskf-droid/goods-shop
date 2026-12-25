@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>결제 확인 | 굿즈샵</title>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🎁</text></svg>">
+  <link rel="stylesheet" href="css/style.css">
+  <script defer src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.121.0/dist/umd/supabase.js" integrity="sha384-8iyj9fdzaHyaEbnrpV+/XO7DfQDpyCLUCXjvf8ZUSCdo2V6Tl2aFEkgp+PKsaN+p" crossorigin="anonymous"></script>
+  <script defer src="js/config.js"></script>
+  <script defer src="js/common.js"></script>
+  <script defer src="js/success.js"></script>
+</head>
+<body>
+  <header id="header"></header>
+  <main>
+    <section class="panel narrow center">
+      <div id="result-icon" class="result-icon" aria-hidden="true">⏳</div>
+      <h1 id="result-title">결제를 확인하고 있습니다</h1>
+      <p id="result-text" role="status">창을 닫지 말고 잠시만 기다려 주세요.</p>
+      <p id="result-links" hidden><a class="button" href="orders.html">내 결제 내역</a> <a class="button light" href="index.html">상품 보기</a></p>
+    </section>
+  </main>
+  <footer>연습용 사이트입니다. 테스트 결제라 실제 돈은 빠져나가지 않습니다.</footer>
+</body>
+</html>
